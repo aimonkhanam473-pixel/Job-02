@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: poppins sans-serif;
+}
+ul, ol{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1427px;
+    margin: 0 auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/*======Nav Start=====*/
+nav{
+    box-shadow: 2px 2px 2px 1px #7e7e7e8f;
+}
+nav .row{
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+        display: flex;
+            gap: 50px;
+}
+nav ul li a{
+    display: inline-block;
+    padding: 30px 0px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+
+}
+nav .btns a{
+    padding: 0px 20px;
+    display: inline-block;
+
+}
+.mobile_menu{
+    display:none;
+}
+/*======Nav end=====*/
+
+
+
+/*==========Hero Start=============*/
+#banner{
+    background-color: #f0f0f0;
+}
+#banner .container{
+    padding-top: 110px;
+    padding-bottom: 110px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    display: inline-block;
+}
+#banner .container .card{
+    background-color: #fff3e3;
+    border-radius: 8px;
+    width: 660px;
+    height: auto;
+    padding: 50px 25px;
+    display: inline-block;
+    text-align: left;
+    font-family: poppins;
+    position: absolute;
+    top: 30%;
+    left:55%;
+}
+#banner .container .card h4{
+    padding-bottom: 10px;
+    font-weight: 20px;
+}
+#banner .container .card h1{
+    font-size: 50px;
+    line-height: 65px;
+    color: #B88E2F;
+    padding-bottom: 25px;
+}
+#banner .container .card p{
+    font-size: 18px;
+    font-weight: 400;
+    padding-bottom: 40px;
+    color: #333333;
+}
+#banner .container .card button{
+    width: 40%;
+    padding: 15px 50px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: #B88E2F;    width: 40%;
+    padding: 15px 50px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: #B88E2F;
+    outline: none;
+    border: none;
+}
+
+/*==========Hero End=============*/
+
+
+/*=========Browse Start=========*/
+#browse{
+    text-align: center;
+}
+#browse .content h2{
+        font-size: 30px;
+        padding-top: 40px;
+        padding-bottom: 7px;
+}
+#browse .content p{
+        padding-bottom: 50px;
+        color: #333333;
+}
+#browse .card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30PX;
+    display: inline-block;
+}
+#browse .card-title h3[
+        font-size: 40px;
+        padding:20px
+]
+/*=========Browse End=========*/

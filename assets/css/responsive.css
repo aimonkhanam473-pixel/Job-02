@@ -1,0 +1,38 @@
+@media (max-width: 1200px) {
+    nav{
+        padding: 20px;
+    }
+    nav ul{
+        display: none;
+    }
+    nav .btns{
+        display: none;
+    }
+    .container{
+        width: 100%;
+        background: fixed;
+    }
+    .mobile_menu{
+    display:block;
+    font-size: 30px;
+    }
+    #banner .card{
+        padding: 15px;
+        width: 50%;
+    }
+    #banner .container .card h1{
+        font-size: 30px;
+        line-height: 40px;
+    }
+    #banner .container .card p{
+        font-size: 12px;
+    }
+    #banner .container .card button{
+        width:30%;
+        font-size: 15px;
+    }
+    .card{
+        width: 100%;
+
+    }
+}
